@@ -12,6 +12,7 @@ I am currently a Master’s student at Sorbonne Université studying Intelligent
      *   [DL1 PR1](https://github.com/AdhamHamdy03/DL1-PR1.git)  
      *   [Image Classification Models Comparison (SVM, k-NN, ANN, CNN)](https://github.com/AdhamHamdy03/Image-Classification-Fashion-MNIST.git)
      *   [MultiModal Analysis of human Behavior](https://github.com/AdhamHamdy03/MAHB.git)
+     *   [Interactive Machine Learning](https://github.com/AdhamHamdy03/tp-hil-serl-group04.git)
       
 *   **Python:** [2D Game Development using OOP and Pygame ](https://github.com/AdhamHamdy03/Python-2D-Game.git)
 *   **ML Practical Work:** [Machine Learning Practical Work](https://github.com/AdhamHamdy03/Machine-Learning-Practical-Work.git)
@@ -47,6 +48,7 @@ Je suis actuellement étudiant en Master à Sorbonne Université en Ingénierie 
        *   [DL1 PR1](https://github.com/AdhamHamdy03/DL1-PR1.git)     
        *   [Comparaison de modèles de classification d'images (SVM, k-NN, ANN, CNN)](https://github.com/AdhamHamdy03/Image-Classification-Fashion-MNIST.git)
        *   [https://github.com/AdhamHamdy03/MAHB.git](https://github.com/AdhamHamdy03/MAHB.git)
+       *   [Machine Learning Interactive](https://github.com/AdhamHamdy03/tp-hil-serl-group04.git)
 *   **Python :** [Développement de jeu 2D avec OOP et Pygame](https://github.com/AdhamHamdy03/Python-2D-Game.git)
 *   ** ML Travaux Pratique :** [Travaux Pratique en Machine Learning ](https://github.com/AdhamHamdy03/Machine-Learning-Practical-Work.git)
 *   **C / Keil :** [Robot de livraison autonome avec capteurs DTMF, IR et ultrasons](https://github.com/AdhamHamdy03/Final-Project-Bachelor-DTMF-Ultrasound-Autonomous-Robot-etc-..git)
