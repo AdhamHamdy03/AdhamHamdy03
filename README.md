@@ -13,6 +13,7 @@ I am currently a Master’s student at Sorbonne Université studying Intelligent
      *   [Image Classification Models Comparison (SVM, k-NN, ANN, CNN)](https://github.com/AdhamHamdy03/Image-Classification-Fashion-MNIST.git)
      *   [MultiModal Analysis of human Behavior](https://github.com/AdhamHamdy03/MAHB.git)
      *   [Interactive Machine Learning : Interactive Robot Learning with HIL-SERL](https://github.com/AdhamHamdy03/tp-hil-serl-group04.git)
+     *   [Interactive Machine Learning : Imitation Learning with LeRobot](https://github.com/AdhamHamdy03/TP2-AIHM.git)
       
 *   **Python:** [2D Game Development using OOP and Pygame ](https://github.com/AdhamHamdy03/Python-2D-Game.git)
 *   **ML Practical Work:** [Machine Learning Practical Work](https://github.com/AdhamHamdy03/Machine-Learning-Practical-Work.git)
