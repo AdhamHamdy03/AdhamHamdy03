@@ -16,7 +16,7 @@ I am currently a Master’s student at Sorbonne Université studying Intelligent
      *   [Interactive Machine Learning : Imitation Learning with LeRobot](https://github.com/AdhamHamdy03/TP2-AIHM.git)
      *   [DPO IMDB_Paper reporduction](https://github.com/Mohamed301020/DPO-imdb-reproduction.git)
      *   [Vit_reproduction](https://github.com/Mohamed301020/vit-reproduction)
-     *   [Robustness of Multimodal Foundation Models under Missing and Corrupted Modalities]
+     *   [Robustness of Multimodal Foundation Models under Missing and Corrupted Modalities](https://github.com/AdhamHamdy03/Analyse-multimodale-du-comportement-humain.git)
        
       
 *   **Python:** [2D Game Development using OOP and Pygame ](https://github.com/AdhamHamdy03/Python-2D-Game.git)
