@@ -22,8 +22,8 @@ I am currently a Master’s student at Sorbonne Université studying Intelligent
 *   **Python:** [2D Game Development using OOP and Pygame ](https://github.com/AdhamHamdy03/Python-2D-Game.git)
 *   **ML Practical Work:** [Machine Learning Practical Work](https://github.com/AdhamHamdy03/Machine-Learning-Practical-Work.git)
 *   **C / Keil:** [Autonomous Delivery Robot with DTMF, IR, and Ultrasound sensors ](https://github.com/AdhamHamdy03/Final-Project-Bachelor-DTMF-Ultrasound-Autonomous-Robot-etc-..git)
-*   **VHDL / Vivado:** Game Console Development on FPGA
-*   **PSpice & Hardware:** Heart Rate Measurement and Counting System
+*   **VHDL / Vivado:** [Game Console Development on FPGA](#)
+*   **PSpice & Hardware:** [Heart Rate Measurement and Counting System](#)
 *   **Image Processing And Computer Vision:** 
     *   [Matlab : Vision For Multiple Moving Cameras](https://github.com/AdhamHamdy03/Vision-For-Multiple-Moving-Cameras-.git)
     *   [Python : Image Processing](https://github.com/AdhamHamdy03/Image-Processing-.git)
@@ -33,6 +33,7 @@ I am currently a Master’s student at Sorbonne Université studying Intelligent
  
 *   **Robotics:**
     *   [Robotic Arm Control for trajectory following](https://github.com/AdhamHamdy03/projet-Bras-robotique.git)
+    *   [Bachelor’s Final Project – Autonomous Mobile Robot with DTMF-Based Beacon Recognition, Ultrasonic Obstacle Detection, and Multi-Microcontroller Localization System](https://github.com/AdhamHamdy03/Projet_Elec_fin_d_etudes.git)
 *   **Capital Markets and Asset Management:** [Practical work Using Python](https://github.com/AdhamHamdy03/Capital-Markets-and-Asset-Management.git)
 *   **Personal Projects:**
       * [Dogs App](https://github.com/AdhamHamdy03/Dog-app-.git)
